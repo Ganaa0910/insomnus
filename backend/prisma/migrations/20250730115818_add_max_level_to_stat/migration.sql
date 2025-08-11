@@ -1,0 +1,2 @@
+-- AlterTable
+ALTER TABLE "Stat" ADD COLUMN     "maxLevel" INTEGER NOT NULL DEFAULT 10;

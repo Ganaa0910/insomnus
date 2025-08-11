@@ -1,0 +1,33 @@
+{
+    "id": "c1d38780-c2b8-44b4-9d18-3b084f848c55",
+    "sceneType": "PREFAB",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 2560,
+        "borderHeight": 2560
+    },
+    "displayList": [
+        {
+            "prefabId": "d776a1c6-208a-4303-ae98-73792f0841ae",
+            "id": "479ae3eb-fdcf-42f4-bb7a-b403688eda53",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "beachTree1Prefab",
+            "x": 705,
+            "y": 542
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

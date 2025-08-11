@@ -1,0 +1,322 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String   @id @default(uuid())
+  createdAt     DateTime @default(now())
+  walletAddress String?  @unique
+  username      String   @unique
+  profileImage  String?
+  xp            Int      @default(0)
+  gold          Int      @default(0)
+  email         String?  @unique
+  socials       Json?
+
+  achievements        AchievementOnUser[]
+  quests              QuestOnUser[]
+  scores              Score[]
+  sessions            Session[]
+  stats               StatOnUser[]
+  summary             UserSummary?
+  AchievementProgress AchievementProgress[]
+}
+
+model Achievement {
+  id          String  @id @default(uuid())
+  tokenId     Int?    @unique
+  title       String
+  description String
+  points      Int?
+  category    String?
+  groupId     String?
+  tier        Int
+  target      Int
+
+  users               AchievementOnUser[]
+  AchievementProgress AchievementProgress[]
+}
+
+model AchievementOnUser {
+  id            String   @id @default(uuid())
+  userId        String
+  achievementId String
+  achievedAt    DateTime @default(now())
+
+  achievement Achievement @relation(fields: [achievementId], references: [id], onDelete: Cascade)
+  user        User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model AchievementProgress {
+  id            String   @id @default(uuid())
+  userId        String
+  achievementId String
+  progress      Int      @default(0)
+  isCompleted   Boolean  @default(false)
+  lastUpdatedAt DateTime @updatedAt
+
+  user        User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  achievement Achievement @relation(fields: [achievementId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, achievementId])
+}
+
+model Quest {
+  id          String    @id @default(uuid())
+  title       String
+  description String
+  type        QuestType
+  objective   String
+  reward      Json
+  isActive    Boolean   @default(true)
+  targetMax   Int
+  targetMin   Int
+
+  users QuestOnUser[]
+}
+
+model QuestOnUser {
+  id          String    @id @default(uuid())
+  userId      String
+  questId     String
+  progress    Int       @default(0)
+  isCompleted Boolean   @default(false)
+  assignedAt  DateTime  @default(now())
+  completedAt DateTime?
+
+  quest Quest @relation(fields: [questId], references: [id], onDelete: Cascade)
+  user  User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Session {
+  id               String    @id @default(uuid())
+  userId           String
+  mapId            String
+  startedAt        DateTime  @default(now())
+  endedAt          DateTime?
+  deathReason      String?
+  suspicious       Boolean   @default(false)
+  experienceGained Int?
+  goldEarned       Int?
+  killPoints       Int?
+  maxSkillLevel    Int?
+  survivalTime     Int?
+  finalScore       Int?
+  consumablesUsed  Int?
+
+  checkpoints        Checkpoint[]
+  mobKills           MobKillOnSession[]
+  runes              RuneOnSession[]
+  map                Map                  @relation(fields: [mapId], references: [id], onDelete: Cascade)
+  user               User                 @relation(fields: [userId], references: [id], onDelete: Cascade)
+  skillsUsed         SkillOnSession[]
+  flags              SuspicionFlag[]
+  SkillKillOnSession SkillKillOnSession[]
+}
+
+model Checkpoint {
+  id         String   @id @default(uuid())
+  sessionId  String
+  timestamp  DateTime
+  xp         Int
+  gold       Int
+  position   String?
+  skillsUsed Json
+  notes      String?
+  session    Session  @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+}
+
+model SuspicionFlag {
+  id        String   @id @default(uuid())
+  sessionId String
+  reason    String
+  severity  Int
+  createdAt DateTime @default(now())
+  session   Session  @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+}
+
+model Stat {
+  id          String       @id @default(uuid())
+  name        String       @unique
+  description String
+  type        StatType
+  maxLevel    Int          @default(15)
+  users       StatOnUser[]
+}
+
+model StatOnUser {
+  id     String @id @default(uuid())
+  userId String
+  statId String
+  level  Int    @default(1)
+  stat   Stat   @relation(fields: [statId], references: [id], onDelete: Cascade)
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, statId])
+}
+
+model Skill {
+  id       String           @id @default(dbgenerated("gen_random_uuid()"))
+  name     String
+  type     SkillType
+  maxStats Int              @default(10)
+  sessions SkillOnSession[]
+}
+
+model SkillOnSession {
+  id         String  @id @default(uuid())
+  sessionId  String
+  skillId    String
+  starsUsed  Int     @default(1)
+  usageCount Int     @default(0)
+  session    Session @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  skill      Skill   @relation(fields: [skillId], references: [id], onDelete: Cascade)
+}
+
+model SkillKillOnSession {
+  id        String    @id @default(uuid())
+  sessionId String
+  skillType SkillType
+  count     Int       @default(0)
+
+  session Session @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+
+  @@unique([sessionId, skillType])
+}
+
+model Rune {
+  id       String          @id @default(dbgenerated("gen_random_uuid()"))
+  category RuneCategory
+  rarity   RuneRarity
+  effect   String
+  sessions RuneOnSession[]
+}
+
+model RuneOnSession {
+  id         String     @id @default(uuid())
+  sessionId  String
+  runeId     String
+  rarity     RuneRarity
+  stackLevel Int        @default(1)
+  rune       Rune       @relation(fields: [runeId], references: [id], onDelete: Cascade)
+  session    Session    @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+}
+
+model Map {
+  id            String    @id @default(dbgenerated("gen_random_uuid()"))
+  name          String    @unique
+  multiplier    Float
+  timeLimit     Int?
+  isBossArena   Boolean   @default(false)
+  mobs          Mob[]
+  sourcePortals Portal[]  @relation("SourcePortals")
+  targetPortals Portal[]  @relation("TargetPortals")
+  scores        Score[]
+  sessions      Session[]
+}
+
+model Portal {
+  id          String   @id @default(dbgenerated("gen_random_uuid()"))
+  sourceMapId String
+  targetMapId String
+  openedAt    DateTime @default(now())
+  duration    Int
+  sourceMap   Map      @relation("SourcePortals", fields: [sourceMapId], references: [id], onDelete: Cascade)
+  targetMap   Map      @relation("TargetPortals", fields: [targetMapId], references: [id], onDelete: Cascade)
+}
+
+model Score {
+  id           String   @id @default(uuid())
+  userId       String
+  mapId        String
+  points       Int
+  survivalTime Int
+  createdAt    DateTime @default(now())
+  map          Map      @relation(fields: [mapId], references: [id], onDelete: Cascade)
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Mob {
+  id          String             @id @default(dbgenerated("gen_random_uuid()"))
+  name        String             @unique
+  type        MobType
+  assetFolder String
+  mapId       String
+  isBoss      Boolean            @default(false)
+  wave        Int?
+  combatStats Json?
+  map         Map                @relation(fields: [mapId], references: [id], onDelete: Cascade)
+  kills       MobKillOnSession[]
+}
+
+model MobKillOnSession {
+  id        String  @id @default(uuid())
+  sessionId String
+  mobId     String
+  count     Int     @default(1)
+  mob       Mob     @relation(fields: [mobId], references: [id], onDelete: Cascade)
+  session   Session @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+}
+
+model UserSummary {
+  userId          String @id
+  totalRuns       Int    @default(0)
+  totalGoldEarned Int    @default(0)
+  totalKillPoints Int    @default(0)
+  maxSkillLevel   Int    @default(0)
+  averageSurvival Int    @default(0)
+  longestSurvival Int    @default(0)
+  user            User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+enum QuestType {
+  DAILY
+  WEEKLY
+}
+
+enum SkillType {
+  FIRE
+  ICE
+  LIGHTNING
+  LIGHT
+  BASIC
+}
+
+enum StatType {
+  MAX_HEALTH
+  MOVESPEED
+  COOLDOWN_REDUCTION
+  DAMAGE_BOOST
+  ATTACK_RANGE
+  PICKUP_RADIUS
+  HP_REGEN
+}
+
+enum RuneCategory {
+  SKILL_RANGE
+  MAX_HEALTH
+  MOVEMENT_SPEED
+  MAGNET_POWER
+  AEGIS
+  XP_BOOST
+  GOLD_BOOST
+  SKILL_COOLDOWN
+}
+
+enum RuneRarity {
+  COMMON
+  RARE
+  LEGENDARY
+}
+
+enum MobType {
+  MELEE
+  RANGED
+  TANK
+  MAGE
+}

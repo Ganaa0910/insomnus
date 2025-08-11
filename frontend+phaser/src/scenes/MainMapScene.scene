@@ -1,0 +1,840 @@
+{
+    "id": "90367e41-f42c-455c-9f0d-695d33ce6143",
+    "sceneType": "SCENE",
+    "settings": {
+        "snapWidth": 32,
+        "snapHeight": 32,
+        "exportClass": true,
+        "autoImport": true,
+        "superClassName": "BaseGameScene",
+        "preloadPackFiles": [],
+        "createMethodName": "editorCreate",
+        "sceneKey": "MainMapScene",
+        "borderWidth": 2560,
+        "borderHeight": 2560
+    },
+    "displayList": [
+        {
+            "type": "TilemapLayer",
+            "id": "b845044d-b7fc-455e-a8ea-d1dbf749a99b",
+            "label": "map_Col_1",
+            "scope": "CLASS",
+            "tilemapId": "6f680f6c-8e16-4437-b8a4-91cb785a737c",
+            "layerName": "Map_Col",
+            "tilesets": [
+                "golden monument anim-going up-packed sheet",
+                "Fire-candelabrum",
+                "side way-Sheet",
+                "Tileset 3",
+                "Wall_3",
+                "rock pillars coming from darkness-bg_2",
+                "Crystals1-improved refraction_11",
+                "Crystals1-improved refraction_6",
+                "Crystals1-improved refraction_8",
+                "Survive_Zone",
+                "statues-far from platforms-bg_4",
+                "statues-far from platforms-bg_2",
+                "statues-far from platforms-bg_1",
+                "statues-far from platforms-bg_0",
+                "statues-far from platforms-bg_5",
+                "Gold",
+                "Bed",
+                "Atlas-props",
+                "platform2",
+                "platform1",
+                "lavafal-for Tiled-spritesheet-16frames"
+            ]
+        },
+        {
+            "type": "TilemapLayer",
+            "id": "b2301399-8353-46a1-9b36-c9516dbcc72f",
+            "label": "walkingArea_1",
+            "scope": "CLASS",
+            "x": -18,
+            "y": 8,
+            "tilemapId": "6f680f6c-8e16-4437-b8a4-91cb785a737c",
+            "layerName": "WalkingArea",
+            "tilesets": [
+                "golden monument anim-going up-packed sheet",
+                "Fire-candelabrum",
+                "side way-Sheet",
+                "Tileset 3",
+                "Wall_3",
+                "rock pillars coming from darkness-bg_2",
+                "Crystals1-improved refraction_11",
+                "Crystals1-improved refraction_6",
+                "Crystals1-improved refraction_8",
+                "Survive_Zone",
+                "statues-far from platforms-bg_4",
+                "statues-far from platforms-bg_2",
+                "statues-far from platforms-bg_1",
+                "statues-far from platforms-bg_0",
+                "statues-far from platforms-bg_5",
+                "Gold",
+                "Bed",
+                "Atlas-props",
+                "platform2",
+                "platform1",
+                "lavafal-for Tiled-spritesheet-16frames"
+            ]
+        },
+        {
+            "type": "TilemapLayer",
+            "id": "25868d0a-39c6-4bb7-852e-a421c95a0f57",
+            "label": "backGround_1",
+            "scope": "CLASS",
+            "x": -18,
+            "y": 8,
+            "tilemapId": "6f680f6c-8e16-4437-b8a4-91cb785a737c",
+            "layerName": "BackGround",
+            "tilesets": [
+                "golden monument anim-going up-packed sheet",
+                "Fire-candelabrum",
+                "side way-Sheet",
+                "Tileset 3",
+                "Wall_3",
+                "rock pillars coming from darkness-bg_2",
+                "Crystals1-improved refraction_11",
+                "Crystals1-improved refraction_6",
+                "Crystals1-improved refraction_8",
+                "Survive_Zone",
+                "statues-far from platforms-bg_4",
+                "statues-far from platforms-bg_2",
+                "statues-far from platforms-bg_1",
+                "statues-far from platforms-bg_0",
+                "statues-far from platforms-bg_5",
+                "Gold",
+                "Bed",
+                "Atlas-props",
+                "platform2",
+                "platform1",
+                "lavafal-for Tiled-spritesheet-16frames"
+            ]
+        },
+        {
+            "type": "TilemapLayer",
+            "id": "7a7500c9-e7f4-4902-a784-48fbae7ff2bf",
+            "label": "backGround",
+            "scope": "CLASS",
+            "tilemapId": "6f680f6c-8e16-4437-b8a4-91cb785a737c",
+            "layerName": "BackGround_1",
+            "tilesets": [
+                "golden monument anim-going up-packed sheet",
+                "Fire-candelabrum",
+                "side way-Sheet",
+                "Tileset 3",
+                "Wall_3",
+                "rock pillars coming from darkness-bg_2",
+                "Crystals1-improved refraction_11",
+                "Crystals1-improved refraction_6",
+                "Crystals1-improved refraction_8",
+                "Survive_Zone",
+                "statues-far from platforms-bg_4",
+                "statues-far from platforms-bg_2",
+                "statues-far from platforms-bg_1",
+                "statues-far from platforms-bg_0",
+                "statues-far from platforms-bg_5",
+                "Gold",
+                "Bed",
+                "Atlas-props",
+                "platform2",
+                "platform1",
+                "lavafal-for Tiled-spritesheet-16frames"
+            ]
+        },
+        {
+            "type": "TilemapLayer",
+            "id": "c2992295-9c7c-4ed1-b76e-341128fabeab",
+            "label": "wall_RD_1",
+            "scope": "CLASS",
+            "x": -18,
+            "y": -20,
+            "tilemapId": "6f680f6c-8e16-4437-b8a4-91cb785a737c",
+            "layerName": "Wall_RD",
+            "tilesets": [
+                "golden monument anim-going up-packed sheet",
+                "Fire-candelabrum",
+                "side way-Sheet",
+                "Tileset 3",
+                "Wall_3",
+                "rock pillars coming from darkness-bg_2",
+                "Crystals1-improved refraction_11",
+                "Crystals1-improved refraction_6",
+                "Crystals1-improved refraction_8",
+                "Survive_Zone",
+                "statues-far from platforms-bg_4",
+                "statues-far from platforms-bg_2",
+                "statues-far from platforms-bg_1",
+                "statues-far from platforms-bg_0",
+                "statues-far from platforms-bg_5",
+                "Gold",
+                "Bed",
+                "Atlas-props",
+                "platform2",
+                "platform1",
+                "lavafal-for Tiled-spritesheet-16frames"
+            ]
+        },
+        {
+            "type": "TilemapLayer",
+            "id": "836c01ec-a856-485d-8f83-bafd412e687c",
+            "label": "wall_Upper_1",
+            "scope": "CLASS",
+            "x": 12,
+            "y": 12,
+            "tilemapId": "6f680f6c-8e16-4437-b8a4-91cb785a737c",
+            "layerName": "Wall_Upper",
+            "tilesets": [
+                "golden monument anim-going up-packed sheet",
+                "Fire-candelabrum",
+                "side way-Sheet",
+                "Tileset 3",
+                "Wall_3",
+                "rock pillars coming from darkness-bg_2",
+                "Crystals1-improved refraction_11",
+                "Crystals1-improved refraction_6",
+                "Crystals1-improved refraction_8",
+                "Survive_Zone",
+                "statues-far from platforms-bg_4",
+                "statues-far from platforms-bg_2",
+                "statues-far from platforms-bg_1",
+                "statues-far from platforms-bg_0",
+                "statues-far from platforms-bg_5",
+                "Gold",
+                "Bed",
+                "Atlas-props",
+                "platform2",
+                "platform1",
+                "lavafal-for Tiled-spritesheet-16frames"
+            ]
+        },
+        {
+            "type": "TilemapLayer",
+            "id": "a87a62ce-bf3e-499e-a22f-a70ad62c9fb0",
+            "label": "wall_RU_1",
+            "scope": "CLASS",
+            "x": -18,
+            "y": -20,
+            "tilemapId": "6f680f6c-8e16-4437-b8a4-91cb785a737c",
+            "layerName": "Wall_RU",
+            "tilesets": [
+                "golden monument anim-going up-packed sheet",
+                "Fire-candelabrum",
+                "side way-Sheet",
+                "Tileset 3",
+                "Wall_3",
+                "rock pillars coming from darkness-bg_2",
+                "Crystals1-improved refraction_11",
+                "Crystals1-improved refraction_6",
+                "Crystals1-improved refraction_8",
+                "Survive_Zone",
+                "statues-far from platforms-bg_4",
+                "statues-far from platforms-bg_2",
+                "statues-far from platforms-bg_1",
+                "statues-far from platforms-bg_0",
+                "statues-far from platforms-bg_5",
+                "Gold",
+                "Bed",
+                "Atlas-props",
+                "platform2",
+                "platform1",
+                "lavafal-for Tiled-spritesheet-16frames"
+            ]
+        },
+        {
+            "type": "TilemapLayer",
+            "id": "07fdb375-6150-48b9-a0bb-ed8bde70b1d0",
+            "label": "wall_down_1",
+            "scope": "CLASS",
+            "x": -18,
+            "y": 12,
+            "tilemapId": "6f680f6c-8e16-4437-b8a4-91cb785a737c",
+            "layerName": "Wall_down",
+            "tilesets": [
+                "golden monument anim-going up-packed sheet",
+                "Fire-candelabrum",
+                "side way-Sheet",
+                "Tileset 3",
+                "Wall_3",
+                "rock pillars coming from darkness-bg_2",
+                "Crystals1-improved refraction_11",
+                "Crystals1-improved refraction_6",
+                "Crystals1-improved refraction_8",
+                "Survive_Zone",
+                "statues-far from platforms-bg_4",
+                "statues-far from platforms-bg_2",
+                "statues-far from platforms-bg_1",
+                "statues-far from platforms-bg_0",
+                "statues-far from platforms-bg_5",
+                "Gold",
+                "Bed",
+                "Atlas-props",
+                "platform2",
+                "platform1",
+                "lavafal-for Tiled-spritesheet-16frames"
+            ]
+        },
+        {
+            "type": "TilemapLayer",
+            "id": "0d50396a-a180-4602-8682-d27b5f7245e9",
+            "label": "survive_Zone_1",
+            "scope": "CLASS",
+            "x": -18,
+            "y": 8,
+            "tilemapId": "6f680f6c-8e16-4437-b8a4-91cb785a737c",
+            "layerName": "Survive_Zone",
+            "tilesets": [
+                "golden monument anim-going up-packed sheet",
+                "Fire-candelabrum",
+                "side way-Sheet",
+                "Tileset 3",
+                "Wall_3",
+                "rock pillars coming from darkness-bg_2",
+                "Crystals1-improved refraction_11",
+                "Crystals1-improved refraction_6",
+                "Crystals1-improved refraction_8",
+                "Survive_Zone",
+                "statues-far from platforms-bg_4",
+                "statues-far from platforms-bg_2",
+                "statues-far from platforms-bg_1",
+                "statues-far from platforms-bg_0",
+                "statues-far from platforms-bg_5",
+                "Gold",
+                "Bed",
+                "Atlas-props",
+                "platform2",
+                "platform1",
+                "lavafal-for Tiled-spritesheet-16frames"
+            ]
+        },
+        {
+            "type": "TilemapLayer",
+            "id": "e803fac6-9047-4880-a152-43505c0b6390",
+            "label": "gold_AC_1",
+            "scope": "CLASS",
+            "x": -18,
+            "y": -24,
+            "tilemapId": "6f680f6c-8e16-4437-b8a4-91cb785a737c",
+            "layerName": "Gold_AC",
+            "tilesets": [
+                "golden monument anim-going up-packed sheet",
+                "Fire-candelabrum",
+                "side way-Sheet",
+                "Tileset 3",
+                "Wall_3",
+                "rock pillars coming from darkness-bg_2",
+                "Crystals1-improved refraction_11",
+                "Crystals1-improved refraction_6",
+                "Crystals1-improved refraction_8",
+                "Survive_Zone",
+                "statues-far from platforms-bg_4",
+                "statues-far from platforms-bg_2",
+                "statues-far from platforms-bg_1",
+                "statues-far from platforms-bg_0",
+                "statues-far from platforms-bg_5",
+                "Gold",
+                "Bed",
+                "Atlas-props",
+                "platform2",
+                "platform1",
+                "lavafal-for Tiled-spritesheet-16frames"
+            ]
+        },
+        {
+            "type": "TilemapLayer",
+            "id": "5ff5ec5f-760f-4f07-88a9-f9948f4a853c",
+            "label": "map",
+            "scope": "CLASS",
+            "tilemapId": "6f680f6c-8e16-4437-b8a4-91cb785a737c",
+            "layerName": "Map_",
+            "tilesets": [
+                "golden monument anim-going up-packed sheet",
+                "Fire-candelabrum",
+                "side way-Sheet",
+                "Tileset 3",
+                "Wall_3",
+                "rock pillars coming from darkness-bg_2",
+                "Crystals1-improved refraction_11",
+                "Crystals1-improved refraction_6",
+                "Crystals1-improved refraction_8",
+                "Survive_Zone",
+                "statues-far from platforms-bg_4",
+                "statues-far from platforms-bg_2",
+                "statues-far from platforms-bg_1",
+                "statues-far from platforms-bg_0",
+                "statues-far from platforms-bg_5",
+                "Gold",
+                "Bed",
+                "Atlas-props",
+                "platform2",
+                "platform1",
+                "lavafal-for Tiled-spritesheet-16frames"
+            ]
+        },
+        {
+            "type": "TilemapLayer",
+            "id": "af2328d3-84b0-4c5f-8e8a-0450f14605a9",
+            "label": "bed_1",
+            "scope": "CLASS",
+            "tilemapId": "6f680f6c-8e16-4437-b8a4-91cb785a737c",
+            "layerName": "Bed",
+            "tilesets": [
+                "golden monument anim-going up-packed sheet",
+                "Fire-candelabrum",
+                "side way-Sheet",
+                "Tileset 3",
+                "Wall_3",
+                "rock pillars coming from darkness-bg_2",
+                "Crystals1-improved refraction_11",
+                "Crystals1-improved refraction_6",
+                "Crystals1-improved refraction_8",
+                "Survive_Zone",
+                "statues-far from platforms-bg_4",
+                "statues-far from platforms-bg_2",
+                "statues-far from platforms-bg_1",
+                "statues-far from platforms-bg_0",
+                "statues-far from platforms-bg_5",
+                "Gold",
+                "Bed",
+                "Atlas-props",
+                "platform2",
+                "platform1",
+                "lavafal-for Tiled-spritesheet-16frames"
+            ]
+        },
+        {
+            "type": "TilemapLayer",
+            "id": "60af166e-5f23-4f1a-8b3d-63c0e21aec55",
+            "label": "vase_AC_1",
+            "scope": "CLASS",
+            "x": -18,
+            "y": 8,
+            "tilemapId": "6f680f6c-8e16-4437-b8a4-91cb785a737c",
+            "layerName": "Vase_AC",
+            "tilesets": [
+                "golden monument anim-going up-packed sheet",
+                "Fire-candelabrum",
+                "side way-Sheet",
+                "Tileset 3",
+                "Wall_3",
+                "rock pillars coming from darkness-bg_2",
+                "Crystals1-improved refraction_11",
+                "Crystals1-improved refraction_6",
+                "Crystals1-improved refraction_8",
+                "Survive_Zone",
+                "statues-far from platforms-bg_4",
+                "statues-far from platforms-bg_2",
+                "statues-far from platforms-bg_1",
+                "statues-far from platforms-bg_0",
+                "statues-far from platforms-bg_5",
+                "Gold",
+                "Bed",
+                "Atlas-props",
+                "platform2",
+                "platform1",
+                "lavafal-for Tiled-spritesheet-16frames"
+            ]
+        },
+        {
+            "prefabId": "fba49a7a-3752-48b8-b135-35e7c9eb4e29",
+            "id": "e5921021-4c3a-4ad8-944d-14de21ff26ef",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "playerPrefab",
+            "scope": "CLASS",
+            "x": 1264,
+            "y": 1286
+        },
+        {
+            "prefabId": "67b5633e-d96a-4150-9092-e838e17aa141",
+            "id": "254e186c-d85b-41de-9792-943d736ac123",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "stoneStatuePrefab",
+            "scope": "CLASS",
+            "x": 944,
+            "y": 869
+        },
+        {
+            "prefabId": "67b5633e-d96a-4150-9092-e838e17aa141",
+            "id": "ec601210-b7d7-4b2d-b288-259737667560",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "stoneStatuePrefab_1",
+            "scope": "CLASS",
+            "x": 944,
+            "y": 1417
+        },
+        {
+            "prefabId": "67b5633e-d96a-4150-9092-e838e17aa141",
+            "id": "83b948be-76b0-4896-8142-878844ca9229",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "stoneStatuePrefab_2",
+            "scope": "CLASS",
+            "x": 1592,
+            "y": 1417
+        },
+        {
+            "prefabId": "67b5633e-d96a-4150-9092-e838e17aa141",
+            "id": "07c6f443-fbc7-458a-a57e-4c31609fdd39",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "stoneStatuePrefab_3",
+            "scope": "CLASS",
+            "x": 1592,
+            "y": 869
+        },
+        {
+            "type": "Sprite",
+            "id": "8f103d24-7e97-4b62-ad85-88da4887c1d9",
+            "label": "torchAnim",
+            "scope": "CLASS",
+            "texture": {
+                "key": "Fire-candelabrum",
+                "frame": 0
+            },
+            "x": 734,
+            "y": 1993,
+            "animationPlayMethod": 1,
+            "animationKey": "TorchAnim"
+        },
+        {
+            "type": "Sprite",
+            "id": "fa4f8fe5-f307-4c8a-beee-313b07cba926",
+            "label": "torchAnim_1",
+            "texture": {
+                "key": "Fire-candelabrum",
+                "frame": 0
+            },
+            "x": 1253,
+            "y": 1993,
+            "animationPlayMethod": 1,
+            "animationKey": "TorchAnim"
+        },
+        {
+            "type": "Sprite",
+            "id": "ff76d993-2ba9-46d0-b1a0-d264f258e494",
+            "label": "torchAnim_2",
+            "texture": {
+                "key": "Fire-candelabrum",
+                "frame": 0
+            },
+            "x": 1799,
+            "y": 1993,
+            "animationPlayMethod": 1,
+            "animationKey": "TorchAnim"
+        },
+        {
+            "type": "Sprite",
+            "id": "a83d65f0-5200-4f26-b61a-b71d021523a7",
+            "label": "torchAnim_3",
+            "texture": {
+                "key": "Fire-candelabrum",
+                "frame": 0
+            },
+            "x": 2017,
+            "y": 1737,
+            "animationPlayMethod": 1,
+            "animationKey": "TorchAnim"
+        },
+        {
+            "type": "Sprite",
+            "id": "e9fcbfc3-a7e8-4c5a-90e5-e1fba668882f",
+            "label": "torchAnim_4",
+            "texture": {
+                "key": "Fire-candelabrum",
+                "frame": 0
+            },
+            "x": 2017,
+            "y": 1231,
+            "animationPlayMethod": 1,
+            "animationKey": "TorchAnim"
+        },
+        {
+            "type": "Sprite",
+            "id": "afc15463-628a-4933-9601-1f1d9870a838",
+            "label": "torchAnim_5",
+            "texture": {
+                "key": "Fire-candelabrum",
+                "frame": 0
+            },
+            "x": 2017,
+            "y": 656,
+            "animationPlayMethod": 1,
+            "animationKey": "TorchAnim"
+        },
+        {
+            "type": "Sprite",
+            "id": "d043bc4e-e490-4b5a-8e82-48d43c60f2c9",
+            "label": "torchAnim_6",
+            "texture": {
+                "key": "Fire-candelabrum",
+                "frame": 0
+            },
+            "x": 514,
+            "y": 1737,
+            "animationPlayMethod": 1,
+            "animationKey": "TorchAnim"
+        },
+        {
+            "type": "Sprite",
+            "id": "76213047-df9c-4fcb-98d2-4c8a2df640ce",
+            "label": "torchAnim_7",
+            "texture": {
+                "key": "Fire-candelabrum",
+                "frame": 0
+            },
+            "x": 514,
+            "y": 1231,
+            "animationPlayMethod": 1,
+            "animationKey": "TorchAnim"
+        },
+        {
+            "type": "Sprite",
+            "id": "450ef178-18f0-4bb2-9633-83c124bd5c21",
+            "label": "torchAnim_8",
+            "texture": {
+                "key": "Fire-candelabrum",
+                "frame": 0
+            },
+            "x": 514,
+            "y": 656,
+            "animationPlayMethod": 1,
+            "animationKey": "TorchAnim"
+        },
+        {
+            "type": "Sprite",
+            "id": "4f745ad9-3c50-4318-9888-1c18a110beb5",
+            "label": "torchAnim_9",
+            "texture": {
+                "key": "Fire-candelabrum",
+                "frame": 0
+            },
+            "x": 770,
+            "y": 485,
+            "animationPlayMethod": 1,
+            "animationKey": "TorchAnim"
+        },
+        {
+            "type": "Sprite",
+            "id": "0f250520-1787-4e4f-9b93-f81418bc06b2",
+            "label": "torchAnim_10",
+            "texture": {
+                "key": "Fire-candelabrum",
+                "frame": 0
+            },
+            "x": 1283,
+            "y": 485,
+            "animationPlayMethod": 1,
+            "animationKey": "TorchAnim"
+        },
+        {
+            "type": "Sprite",
+            "id": "8be4a721-0c04-4879-beeb-db2d5660085b",
+            "label": "torchAnim_11",
+            "texture": {
+                "key": "Fire-candelabrum",
+                "frame": 0
+            },
+            "x": 1831,
+            "y": 485,
+            "animationPlayMethod": 1,
+            "animationKey": "TorchAnim"
+        },
+        {
+            "type": "Sprite",
+            "id": "f76c77e2-b68e-4c4a-befb-ec4b9f53b959",
+            "label": "telAnimation",
+            "texture": {
+                "key": "golden monument anim-going up-packed sheet",
+                "frame": 53
+            },
+            "x": 72,
+            "y": 57,
+            "animationPlayMethod": 1,
+            "animationKey": "TelAnimation"
+        },
+        {
+            "type": "Sprite",
+            "id": "c6dd3cf0-1844-4713-8735-63f302207662",
+            "label": "telAnimation_1",
+            "texture": {
+                "key": "golden monument anim-going up-packed sheet",
+                "frame": 53
+            },
+            "x": 2482,
+            "y": 57,
+            "animationPlayMethod": 1,
+            "animationKey": "TelAnimation"
+        },
+        {
+            "type": "Sprite",
+            "id": "9a45a345-2f34-4dae-956a-0edec54c137f",
+            "label": "telAnimation_2",
+            "texture": {
+                "key": "golden monument anim-going up-packed sheet",
+                "frame": 53
+            },
+            "x": 2482,
+            "y": 2420,
+            "animationPlayMethod": 1,
+            "animationKey": "TelAnimation"
+        },
+        {
+            "type": "Sprite",
+            "id": "7e6d5aae-35f8-41e1-befd-d687f79051f1",
+            "label": "telAnimation_3",
+            "texture": {
+                "key": "golden monument anim-going up-packed sheet",
+                "frame": 53
+            },
+            "x": 72,
+            "y": 2420,
+            "animationPlayMethod": 1,
+            "animationKey": "TelAnimation"
+        },
+        {
+            "type": "TilemapLayer",
+            "id": "2d912828-fdbb-48aa-9afc-6e66d3730a7b",
+            "label": "vase_1",
+            "scope": "CLASS",
+            "visible": false,
+            "tilemapId": "6f680f6c-8e16-4437-b8a4-91cb785a737c",
+            "layerName": "Vase",
+            "tilesets": [
+                "golden monument anim-going up-packed sheet",
+                "Fire-candelabrum",
+                "side way-Sheet",
+                "Tileset 3",
+                "Wall_3",
+                "rock pillars coming from darkness-bg_2",
+                "Crystals1-improved refraction_11",
+                "Crystals1-improved refraction_6",
+                "Crystals1-improved refraction_8",
+                "Survive_Zone",
+                "statues-far from platforms-bg_4",
+                "statues-far from platforms-bg_2",
+                "statues-far from platforms-bg_1",
+                "statues-far from platforms-bg_0",
+                "statues-far from platforms-bg_5",
+                "Gold",
+                "Bed",
+                "Atlas-props",
+                "platform2",
+                "platform1",
+                "lavafal-for Tiled-spritesheet-16frames"
+            ]
+        }
+    ],
+    "plainObjects": [
+        {
+            "id": "6f680f6c-8e16-4437-b8a4-91cb785a737c",
+            "type": "Tilemap",
+            "label": "mainMap",
+            "key": "mainMap",
+            "tilesets": [
+                {
+                    "name": "golden monument anim-going up-packed sheet",
+                    "imageKey": "golden monument anim-going up-packed sheet"
+                },
+                {
+                    "name": "Fire-candelabrum",
+                    "imageKey": "Fire-candelabrum"
+                },
+                {
+                    "name": "side way-Sheet",
+                    "imageKey": "side way-Sheet"
+                },
+                {
+                    "name": "Tileset 3",
+                    "imageKey": "Tileset 3"
+                },
+                {
+                    "name": "Wall_3",
+                    "imageKey": "Wall_3"
+                },
+                {
+                    "name": "rock pillars coming from darkness-bg_2",
+                    "imageKey": "rock pillars coming from darkness-bg_2"
+                },
+                {
+                    "name": "Crystals1-improved refraction_11",
+                    "imageKey": "Crystals1-improved refraction_11"
+                },
+                {
+                    "name": "Crystals1-improved refraction_6",
+                    "imageKey": "Crystals1-improved refraction_6"
+                },
+                {
+                    "name": "Crystals1-improved refraction_8",
+                    "imageKey": "Crystals1-improved refraction_8"
+                },
+                {
+                    "name": "Survive_Zone",
+                    "imageKey": "Survive_Zone"
+                },
+                {
+                    "name": "statues-far from platforms-bg_4",
+                    "imageKey": "statues-far from platforms-bg_4"
+                },
+                {
+                    "name": "statues-far from platforms-bg_2",
+                    "imageKey": "statues-far from platforms-bg_2"
+                },
+                {
+                    "name": "statues-far from platforms-bg_1",
+                    "imageKey": "statues-far from platforms-bg_1"
+                },
+                {
+                    "name": "statues-far from platforms-bg_0",
+                    "imageKey": "statues-far from platforms-bg_0"
+                },
+                {
+                    "name": "statues-far from platforms-bg_5",
+                    "imageKey": "statues-far from platforms-bg_5"
+                },
+                {
+                    "name": "Gold",
+                    "imageKey": "Gold"
+                },
+                {
+                    "name": "Bed",
+                    "imageKey": "Bed"
+                },
+                {
+                    "name": "Atlas-props",
+                    "imageKey": "Atlas-props"
+                },
+                {
+                    "name": "platform2",
+                    "imageKey": "platform2"
+                },
+                {
+                    "name": "platform1",
+                    "imageKey": "platform1"
+                },
+                {
+                    "name": "lavafal-for Tiled-spritesheet-16frames",
+                    "imageKey": "lavafal-for Tiled-spritesheet-16frames"
+                }
+            ]
+        }
+    ],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

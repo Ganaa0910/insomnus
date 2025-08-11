@@ -1,0 +1,206 @@
+[
+  {
+    "title": "Fire Walker",
+    "type": "DAILY",
+    "objective": "Kill  mobs with Fire spells",
+    "targetMin": 30,
+    "targetMax": 60,
+    "reward": {
+      "xp": 100,
+      "gold": 50
+    },
+    "isActive": true
+  },
+  {
+    "title": "Ice Breaker",
+    "type": "DAILY",
+    "objective": "Kill  mobs with Ice spells",
+    "targetMin": 30,
+    "targetMax": 60,
+    "reward": {
+      "xp": 100,
+      "gold": 50
+    },
+    "isActive": true
+  },
+  {
+    "title": "Storm Bringer",
+    "type": "DAILY",
+    "objective": "Kill  mobs with Lightning spells",
+    "targetMin": 30,
+    "targetMax": 60,
+    "reward": {
+      "xp": 100,
+      "gold": 50
+    },
+    "isActive": true
+  },
+  {
+    "title": "Distance Fighter",
+    "type": "DAILY",
+    "objective": "Kill  Ranged mobs",
+    "targetMin": 20,
+    "targetMax": 50,
+    "reward": {
+      "xp": 100,
+      "gold": 50
+    },
+    "isActive": true
+  },
+  {
+    "title": "Armor Breaker",
+    "type": "DAILY",
+    "objective": "Kill  Tank mobs",
+    "targetMin": 5,
+    "targetMax": 30,
+    "reward": {
+      "xp": 100,
+      "gold": 50
+    },
+    "isActive": true
+  },
+  {
+    "title": "Raw Power",
+    "type": "DAILY",
+    "objective": "Kill  mobs with Basic Attacks",
+    "targetMin": 50,
+    "targetMax": 100,
+    "reward": {
+      "xp": 100,
+      "gold": 50
+    },
+    "isActive": true
+  },
+  {
+    "title": "Boss Slayes",
+    "type": "DAILY",
+    "objective": "Kill  Boss Level mob",
+    "targetMin": 1,
+    "targetMax": 3,
+    "reward": {
+      "xp": 100,
+      "gold": 50
+    },
+    "isActive": true
+  },
+  {
+    "title": "Spell Weaver",
+    "type": "DAILY",
+    "objective": "Kill  mobs with any spells",
+    "targetMin": 100,
+    "targetMax": 150,
+    "reward": {
+      "xp": 100,
+      "gold": 50
+    },
+    "isActive": true
+  },
+  {
+    "title": "Survival Instinct",
+    "type": "DAILY",
+    "objective": "Use  consumable items",
+    "targetMin": 2,
+    "targetMax": 8,
+    "reward": {
+      "xp": 100,
+      "gold": 50
+    },
+    "isActive": true
+  },
+  {
+    "title": "Weekly Massacre",
+    "type": "WEEKLY",
+    "objective": "Kill  mobs total",
+    "targetMin": 150,
+    "targetMax": 450,
+    "reward": {
+      "xp": 100,
+      "gold": 50
+    },
+    "isActive": true
+  },
+  {
+    "title": "Prepared Explorer",
+    "type": "WEEKLY",
+    "objective": "Use  consumable items",
+    "targetMin": 10,
+    "targetMax": 25,
+    "reward": {
+      "xp": 100,
+      "gold": 50
+    },
+    "isActive": true
+  },
+  {
+    "title": "Tri-Element Destroyer",
+    "type": "WEEKLY",
+    "objective": "Kill  mobs with spells (any combination)",
+    "targetMin": 100,
+    "targetMax": 500,
+    "reward": {
+      "xp": 100,
+      "gold": 50
+    },
+    "isActive": true
+  },
+  {
+    "title": "Boss Hunter",
+    "type": "WEEKLY",
+    "objective": "Kill  Boss Level mobs",
+    "targetMin": 2,
+    "targetMax": 7,
+    "reward": {
+      "xp": 100,
+      "gold": 50
+    },
+    "isActive": true
+  },
+  {
+    "title": "Ranged Nemesis",
+    "type": "WEEKLY",
+    "objective": "Kill  Ranged mobs",
+    "targetMin": 100,
+    "targetMax": 250,
+    "reward": {
+      "xp": 100,
+      "gold": 50
+    },
+    "isActive": true
+  },
+  {
+    "title": "Tank Destroyer",
+    "type": "WEEKLY",
+    "objective": "Kill  Tank mobs",
+    "targetMin": 60,
+    "targetMax": 150,
+    "reward": {
+      "xp": 100,
+      "gold": 50
+    },
+    "isActive": true
+  },
+  {
+    "title": "Fundamentalist",
+    "type": "WEEKLY",
+    "objective": "Kill  mobs with Basic Attacks",
+    "targetMin": 300,
+    "targetMax": 500,
+    "reward": {
+      "xp": 100,
+      "gold": 50
+    },
+    "isActive": true
+  },
+  {
+    "title": "Melee Master",
+    "type": "WEEKLY",
+    "objective": "Kill  Melee mobs",
+    "targetMin": 250,
+    "targetMax": 500,
+    "reward": {
+      "xp": 100,
+      "gold": 50
+    },
+    "isActive": true
+  }
+]

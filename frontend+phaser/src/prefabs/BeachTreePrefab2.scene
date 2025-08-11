@@ -1,0 +1,35 @@
+{
+    "id": "5b419c11-5fa5-450e-aa13-d2819eb0f312",
+    "sceneType": "PREFAB",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 2560,
+        "borderHeight": 2560
+    },
+    "displayList": [
+        {
+            "type": "Sprite",
+            "id": "dba99db9-0cc9-4c95-a5ac-f186068fc8a4",
+            "label": "tree3",
+            "texture": {
+                "key": "TreePalmSheet_03",
+                "frame": 0
+            },
+            "x": 960,
+            "y": 971,
+            "animationPlayMethod": 1,
+            "animationKey": "Tree3"
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

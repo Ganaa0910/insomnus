@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Lightning Chain",
+    "type": "LIGHTNING",
+    "maxStats": 10
+  },
+  {
+    "name": "Fire Orb",
+    "type": "FIRE",
+    "maxStats": 10
+  },
+  {
+    "name": "Ice Shard",
+    "type": "ICE",
+    "maxStats": 10
+  },
+  {
+    "name": "Shadow Bolt",
+    "type": "LIGHT",
+    "maxStats": 10
+  },
+  {
+    "name": "Light Beam",
+    "type": "LIGHT",
+    "maxStats": 10
+  },
+  {
+    "name": "Boomerang",
+    "type": "BASIC",
+    "maxStats": 10
+  },
+  {
+    "name": "Teleport Strike",
+    "type": "BASIC",
+    "maxStats": 10
+  },
+  {
+    "name": "Shield Aura",
+    "type": "BASIC",
+    "maxStats": 10
+  },
+  {
+    "name": "Time Slow",
+    "type": "BASIC",
+    "maxStats": 10
+  }
+]

@@ -1,0 +1,60 @@
+// app/constants/stat_config.ts
+
+export const STAT_CONFIG = {
+  'Strength': {
+    baseCost: 100,
+    multiplier: 1.5,
+    base: 100,
+    perLevel: 20,
+    bonusKey: 'maxHealthBonus',
+    maxLevel: 15,
+  },
+  'Agility': {
+    baseCost: 125,
+    multiplier: 1.4,
+    base: 200,
+    perLevel: 15,
+    bonusKey: 'moveSpeedBonus',
+    maxLevel: 12,
+  },
+  'Intelligence': {
+    baseCost: 175,
+    multiplier: 1.7,
+    base: 1,
+    perLevel: 0.1,
+    bonusKey: 'cooldownReduction',
+    maxLevel: 10,
+  },
+  'Attack Damage': {
+    baseCost: 150,
+    multiplier: 1.6,
+    base: 10,
+    perLevel: 2,
+    bonusKey: 'damageBonus',
+    maxLevel: 15,
+  },
+  'Attack Range': {
+    baseCost: 120,
+    multiplier: 1.3,
+    base: 45,
+    perLevel: 0,
+    bonusKey: 'attackRangeBonus',
+    maxLevel: 10,
+  },
+  'Pick up radius': {
+    baseCost: 120,
+    multiplier: 1.3,
+    base: 50,
+    perLevel: 10,
+    bonusKey: 'pickupRangeBonus',
+    maxLevel: 12,
+  },
+  'HP regen': {
+    baseCost: 180,
+    multiplier: 1.6,
+    base: 0,
+    perLevel: 0.5,
+    bonusKey: 'hpRegenBonus',
+    maxLevel: 10,
+  },
+} as const

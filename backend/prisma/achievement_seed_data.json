@@ -1,0 +1,344 @@
+[
+  {
+    "title": "First Blood",
+    "tier": 1,
+    "points": 100,
+    "target": 10,
+    "groupId": "#001",
+    "category": "Kill count/Mob",
+    "description": "Kill 10/10'000/1'000'000 mob total"
+  },
+  {
+    "title": "Death's Apprentice",
+    "tier": 2,
+    "points": 200,
+    "target": 10000,
+    "groupId": "#001",
+    "category": "Kill count/Mob",
+    "description": "Kill 10/10'000/1'000'000 mob total"
+  },
+  {
+    "title": "Legend of the Depths",
+    "tier": 3,
+    "points": 300,
+    "target": 1000000,
+    "groupId": "#001",
+    "category": "Kill count/Mob",
+    "description": "Kill 10/10'000/1'000'000 mob total"
+  },
+  {
+    "title": "Quick Sip",
+    "tier": 1,
+    "points": 100,
+    "target": 5,
+    "groupId": "#002",
+    "category": "Item",
+    "description": "Use 5/25/100/2'500/10'000 consiumable item"
+  },
+  {
+    "title": "Prepared Wanderer",
+    "tier": 2,
+    "points": 200,
+    "target": 25,
+    "groupId": "#002",
+    "category": "Item",
+    "description": "Use 5/25/100/2'500/10'000 consiumable item"
+  },
+  {
+    "title": "Seasoned Survivor",
+    "tier": 3,
+    "points": 300,
+    "target": 100,
+    "groupId": "#002",
+    "category": "Item",
+    "description": "Use 5/25/100/2'500/10'000 consiumable item"
+  },
+  {
+    "title": "Resource Master",
+    "tier": 4,
+    "points": 400,
+    "target": 2500,
+    "groupId": "#002",
+    "category": "Item",
+    "description": "Use 5/25/100/2'500/10'000 consiumable item"
+  },
+  {
+    "title": "Alchemist's Dream",
+    "tier": 5,
+    "points": 500,
+    "target": 10000,
+    "groupId": "#002",
+    "category": "Item",
+    "description": "Use 5/25/100/2'500/10'000 consiumable item"
+  },
+  {
+    "title": "Terror of Terrors",
+    "tier": 1,
+    "points": 100,
+    "target": 1,
+    "groupId": "#003",
+    "category": "Kill count/Mob",
+    "description": "Kill 1/100/10'000 Boss Level MOBS"
+  },
+  {
+    "title": "The Unchained",
+    "tier": 2,
+    "points": 200,
+    "target": 100,
+    "groupId": "#003",
+    "category": "Kill count/Mob",
+    "description": "Kill 1/100/10'000 Boss Level MOBS"
+  },
+  {
+    "title": "Apex Predator",
+    "tier": 3,
+    "points": 300,
+    "target": 10000,
+    "groupId": "#003",
+    "category": "Kill count/Mob",
+    "description": "Kill 1/100/10'000 Boss Level MOBS"
+  },
+  {
+    "title": "Arrow Dodger",
+    "tier": 1,
+    "points": 100,
+    "target": 10,
+    "groupId": "#004",
+    "category": "Kill count/Mob",
+    "description": "Kill 10/1'000/100'000 Ranged mob total"
+  },
+  {
+    "title": "The Unchained",
+    "tier": 2,
+    "points": 200,
+    "target": 1000,
+    "groupId": "#004",
+    "category": "Kill count/Mob",
+    "description": "Kill 10/1'000/100'000 Ranged mob total"
+  },
+  {
+    "title": "The Untouchable",
+    "tier": 3,
+    "points": 300,
+    "target": 100000,
+    "groupId": "#004",
+    "category": "Kill count/Mob",
+    "description": "Kill 10/1'000/100'000 Ranged mob total"
+  },
+  {
+    "title": "Close Quarters",
+    "tier": 1,
+    "points": 100,
+    "target": 50,
+    "groupId": "#005",
+    "category": "Kill count/Mob",
+    "description": "Kill 50/5'000/500'000 Melee mob total"
+  },
+  {
+    "title": "Blade Dancer",
+    "tier": 2,
+    "points": 200,
+    "target": 5000,
+    "groupId": "#005",
+    "category": "Kill count/Mob",
+    "description": "Kill 50/5'000/500'000 Melee mob total"
+  },
+  {
+    "title": "The Relentless",
+    "tier": 3,
+    "points": 300,
+    "target": 500000,
+    "groupId": "#005",
+    "category": "Kill count/Mob",
+    "description": "Kill 50/5'000/500'000 Melee mob total"
+  },
+  {
+    "title": "Armor Piercer",
+    "tier": 1,
+    "points": 100,
+    "target": 30,
+    "groupId": "#006",
+    "category": "Kill count/Mob",
+    "description": "Kill 30/3'000/300'000 Tank mob total"
+  },
+  {
+    "title": "Fortress Breaker",
+    "tier": 2,
+    "points": 200,
+    "target": 3000,
+    "groupId": "#006",
+    "category": "Kill count/Mob",
+    "description": "Kill 30/3'000/300'000 Tank mob total"
+  },
+  {
+    "title": "The Unstoppable",
+    "tier": 3,
+    "points": 300,
+    "target": 300000,
+    "groupId": "#006",
+    "category": "Kill count/Mob",
+    "description": "Kill 30/3'000/300'000 Tank mob total"
+  },
+  {
+    "title": "Still Steel",
+    "tier": 1,
+    "points": 100,
+    "target": 10,
+    "groupId": "#007",
+    "category": "Kill count/Skill",
+    "description": "Kill 10/1'000/100'000 Any mob with Basic Attck total"
+  },
+  {
+    "title": "Purist Warrior",
+    "tier": 2,
+    "points": 200,
+    "target": 1000,
+    "groupId": "#007",
+    "category": "Kill count/Skill",
+    "description": "Kill 10/1'000/100'000 Any mob with Basic Attck total"
+  },
+  {
+    "title": "Pure Destruction",
+    "tier": 3,
+    "points": 300,
+    "target": 100000,
+    "groupId": "#007",
+    "category": "Kill count/Skill",
+    "description": "Kill 10/1'000/100'000 Any mob with Basic Attck total"
+  },
+  {
+    "title": "Spark Igniter",
+    "tier": 1,
+    "points": 100,
+    "target": 10,
+    "groupId": "#008",
+    "category": "Kill count/Skill",
+    "description": "Kill 10/1'000/100'000 Any mob with Fire Spell total"
+  },
+  {
+    "title": "Blazing Terror",
+    "tier": 2,
+    "points": 200,
+    "target": 1000,
+    "groupId": "#008",
+    "category": "Kill count/Skill",
+    "description": "Kill 10/1'000/100'000 Any mob with Fire Spell total"
+  },
+  {
+    "title": "Inferno Master",
+    "tier": 3,
+    "points": 300,
+    "target": 100000,
+    "groupId": "#008",
+    "category": "Kill count/Skill",
+    "description": "Kill 10/1'000/100'000 Any mob with Fire Spell total"
+  },
+  {
+    "title": "Cold Snap",
+    "tier": 1,
+    "points": 100,
+    "target": 10,
+    "groupId": "#009",
+    "category": "Kill count/Skill",
+    "description": "Kill 10/1'000/100'000 Any mob with Ice Spell total"
+  },
+  {
+    "title": "Winter's Wrath",
+    "tier": 2,
+    "points": 200,
+    "target": 1000,
+    "groupId": "#009",
+    "category": "Kill count/Skill",
+    "description": "Kill 10/1'000/100'000 Any mob with Ice Spell total"
+  },
+  {
+    "title": "Absolute Zero",
+    "tier": 3,
+    "points": 300,
+    "target": 100000,
+    "groupId": "#009",
+    "category": "Kill count/Skill",
+    "description": "Kill 10/1'000/100'000 Any mob with Ice Spell total"
+  },
+  {
+    "title": "Spark Plug",
+    "tier": 1,
+    "points": 100,
+    "target": 10,
+    "groupId": "#010",
+    "category": "Kill count/Skill",
+    "description": "Kill 10/1'000/100'000 Any mob with Lighting Spell total"
+  },
+  {
+    "title": "Storm Caller",
+    "tier": 2,
+    "points": 200,
+    "target": 1000,
+    "groupId": "#010",
+    "category": "Kill count/Skill",
+    "description": "Kill 10/1'000/100'000 Any mob with Lighting Spell total"
+  },
+  {
+    "title": "Thunder God",
+    "tier": 3,
+    "points": 300,
+    "target": 100000,
+    "groupId": "#010",
+    "category": "Kill count/Skill",
+    "description": "Kill 10/1'000/100'000 Any mob with Lighting Spell total"
+  },
+  {
+    "title": "Daily Grind",
+    "tier": 1,
+    "points": 100,
+    "target": 7,
+    "groupId": "#011",
+    "category": "Complete",
+    "description": "Complete 7/50/365 Daily Quests"
+  },
+  {
+    "title": "Routine Master",
+    "tier": 2,
+    "points": 200,
+    "target": 50,
+    "groupId": "#011",
+    "category": "Complete",
+    "description": "Complete 7/50/365 Daily Quests"
+  },
+  {
+    "title": "Eternal Wanderer",
+    "tier": 3,
+    "points": 300,
+    "target": 365,
+    "groupId": "#011",
+    "category": "Complete",
+    "description": "Complete 7/50/365 Daily Quests"
+  },
+  {
+    "title": "Weekly Warrior",
+    "tier": 1,
+    "points": 100,
+    "target": 4,
+    "groupId": "#012",
+    "category": "Complete",
+    "description": "Complete 4/25/100 Weekly Quests"
+  },
+  {
+    "title": "Consistent Survivor",
+    "tier": 2,
+    "points": 200,
+    "target": 25,
+    "groupId": "#012",
+    "category": "Complete",
+    "description": "Complete 4/25/100 Weekly Quests"
+  },
+  {
+    "title": "Dungeon Veteran",
+    "tier": 3,
+    "points": 300,
+    "target": 100,
+    "groupId": "#012",
+    "category": "Complete",
+    "description": "Complete 4/25/100 Weekly Quests"
+  }
+]

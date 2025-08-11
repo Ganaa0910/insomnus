@@ -1,0 +1,142 @@
+[
+  {
+    "username": "player1",
+    "walletAddress": "0xdc949006fd84676324144da8f2fea8b353601f8c",
+    "profileImage": null,
+    "xp": 177,
+    "gold": 47
+  },
+  {
+    "username": "player2",
+    "walletAddress": "0x1e6a55ffc4fff1fa422fb18338a1c8a4dd900ec0",
+    "profileImage": null,
+    "xp": 372,
+    "gold": 209
+  },
+  {
+    "username": "player3",
+    "walletAddress": "0x16d3e1759fe274b1ce7e01728666062f4c77e215",
+    "profileImage": null,
+    "xp": 2,
+    "gold": 273
+  },
+  {
+    "username": "player4",
+    "walletAddress": "0x50acc9e1bffec971cdcacc30c7613628426efe22",
+    "profileImage": null,
+    "xp": 0,
+    "gold": 189
+  },
+  {
+    "username": "player5",
+    "walletAddress": "0xb7c36c05742b42858df14f13a40924e12872f1bc",
+    "profileImage": null,
+    "xp": 185,
+    "gold": 175
+  },
+  {
+    "username": "player6",
+    "walletAddress": "0x130ba106faae31811eabdf3958ff9da56bb8cf74",
+    "profileImage": null,
+    "xp": 391,
+    "gold": 125
+  },
+  {
+    "username": "player7",
+    "walletAddress": "0xbd6abd3d3274a1fbc3d3445e74c677cf46ec8592",
+    "profileImage": null,
+    "xp": 432,
+    "gold": 223
+  },
+  {
+    "username": "player8",
+    "walletAddress": "0xbc2faea4500d85f55d613eb4707567d2faa6be67",
+    "profileImage": null,
+    "xp": 99,
+    "gold": 124
+  },
+  {
+    "username": "player9",
+    "walletAddress": "0x44f5567e31abcac18a41fdf34374d6bc950a283d",
+    "profileImage": null,
+    "xp": 78,
+    "gold": 218
+  },
+  {
+    "username": "player10",
+    "walletAddress": "0x97fba734baf33765bc2bfed4f9bb0810415a2e2d",
+    "profileImage": null,
+    "xp": 109,
+    "gold": 167
+  },
+  {
+    "username": "player11",
+    "walletAddress": "0xaaeb1284e0f661c277944dde4e891c6c1dabc8e3",
+    "profileImage": null,
+    "xp": 248,
+    "gold": 255
+  },
+  {
+    "username": "player12",
+    "walletAddress": "0x48d664694be53904403a1da21fd301f3aaba813c",
+    "profileImage": null,
+    "xp": 8,
+    "gold": 146
+  },
+  {
+    "username": "player13",
+    "walletAddress": "0x41e4e9064d377fdc78ff8f5cea00efa0528f68f7",
+    "profileImage": null,
+    "xp": 34,
+    "gold": 153
+  },
+  {
+    "username": "player14",
+    "walletAddress": "0x347ff12e4fccec952bdbcf7117fac0d5a89aa267",
+    "profileImage": null,
+    "xp": 109,
+    "gold": 270
+  },
+  {
+    "username": "player15",
+    "walletAddress": "0xcb1a07510fc5aa30438fc7d696ed8259ecd989f4",
+    "profileImage": null,
+    "xp": 364,
+    "gold": 140
+  },
+  {
+    "username": "player16",
+    "walletAddress": "0x8efe43324388a59774451fa832ee4b0b8acc556b",
+    "profileImage": null,
+    "xp": 365,
+    "gold": 123
+  },
+  {
+    "username": "player17",
+    "walletAddress": "0xa6fbb2d62d214289e752edf18d8c1151fcf69852",
+    "profileImage": null,
+    "xp": 253,
+    "gold": 241
+  },
+  {
+    "username": "player18",
+    "walletAddress": "0x9ef5180443ad580e6c0dac786e5a8cec1909f277",
+    "profileImage": null,
+    "xp": 93,
+    "gold": 74
+  },
+  {
+    "username": "player19",
+    "walletAddress": "0x024317ec481949dfdc0413fbf7c66c8a82b7adaa",
+    "profileImage": null,
+    "xp": 220,
+    "gold": 67
+  },
+  {
+    "username": "player20",
+    "walletAddress": "0x37639f812cfa19b92b0a277aa63411decc28e405",
+    "profileImage": null,
+    "xp": 93,
+    "gold": 199
+  }
+]

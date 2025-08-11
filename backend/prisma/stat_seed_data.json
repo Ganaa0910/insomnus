@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Strength",
+    "type": "MAX_HEALTH",
+    "description": "Increase max health"
+  },
+  {
+    "name": "Agility",
+    "type": "MOVESPEED",
+    "description": "Increase Movespeed"
+  },
+  {
+    "name": "Intelligence",
+    "type": "COOLDOWN_REDUCTION",
+    "description": "Decrease cool down"
+  },
+  {
+    "name": "Attack Damage",
+    "type": "DAMAGE_BOOST",
+    "description": "Increase max damage"
+  },
+  {
+    "name": "Attack Range",
+    "type": "ATTACK_RANGE",
+    "description": "Increase Attack Range"
+  },
+  {
+    "name": "Pick up radius",
+    "type": "PICKUP_RADIUS",
+    "description": "Increase max range for item or exp etc"
+  },
+  {
+    "name": "HP regen",
+    "type": "HP_REGEN",
+    "description": "Increase HP regen"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "name": "Zombie",
+    "type": "MELEE",
+    "mapName": "Main #001",
+    "attackDamage": "Average",
+    "movementSpeed": "Moderately low average",
+    "attackSpeed": "melee",
+    "healthPoint": "Average"
+  },
+  {
+    "name": "Tank Zombie",
+    "type": "TANK",
+    "mapName": "Main #001",
+    "attackDamage": "Average",
+    "movementSpeed": "Low",
+    "attackSpeed": "melee",
+    "healthPoint": "Moderately high average"
+  },
+  {
+    "name": "Zombie Shooter",
+    "type": "RANGED",
+    "mapName": "Main #001",
+    "attackDamage": "Average",
+    "movementSpeed": "Average",
+    "attackSpeed": "Low",
+    "healthPoint": "Low"
+  },
+  {
+    "name": "Assasin",
+    "type": "MELEE",
+    "mapName": "Main #001",
+    "attackDamage": "Average",
+    "movementSpeed": "High",
+    "attackSpeed": "melee",
+    "healthPoint": "Moderately low average"
+  },
+  {
+    "name": "Assasin tank",
+    "type": "TANK",
+    "mapName": "Main #001",
+    "attackDamage": "Moderately high average",
+    "movementSpeed": "Low",
+    "attackSpeed": "melee",
+    "healthPoint": "Moderately high average"
+  },
+  {
+    "name": "Acher Assasin",
+    "type": "RANGED",
+    "mapName": "Main #001",
+    "attackDamage": "High",
+    "movementSpeed": "Low",
+    "attackSpeed": "Low",
+    "healthPoint": "Moderately low average"
+  },
+  {
+    "name": "Big Dude",
+    "type": "TANK",
+    "mapName": "Main #001",
+    "attackDamage": "Moderately low average",
+    "movementSpeed": "Low",
+    "attackSpeed": "melee",
+    "healthPoint": "High"
+  },
+  {
+    "name": "Wreacker",
+    "type": "MELEE",
+    "mapName": "Main #001",
+    "attackDamage": "Moderately high average",
+    "movementSpeed": "Moderately low average",
+    "attackSpeed": "melee",
+    "healthPoint": "Average"
+  },
+  {
+    "name": "Chopper",
+    "type": "MELEE",
+    "mapName": "Main #001",
+    "attackDamage": "Average",
+    "movementSpeed": "Average",
+    "attackSpeed": "melee",
+    "healthPoint": "Moderately high average"
+  },
+  {
+    "name": "Bomber",
+    "type": "MELEE",
+    "mapName": "Main #001",
+    "attackDamage": "High",
+    "movementSpeed": "Moderately high average",
+    "attackSpeed": "melee",
+    "healthPoint": "Low"
+  },
+  {
+    "name": "Saber",
+    "type": "MELEE",
+    "mapName": "Main #001",
+    "attackDamage": "Average",
+    "movementSpeed": "Moderately high average",
+    "attackSpeed": "melee",
+    "healthPoint": "Moderately low average"
+  },
+  {
+    "name": "Guardian ",
+    "type": "TANK",
+    "mapName": "Main #001",
+    "attackDamage": "Average",
+    "movementSpeed": "Low",
+    "attackSpeed": "melee",
+    "healthPoint": "High"
+  },
+  {
+    "name": "Crawler",
+    "type": "MELEE",
+    "mapName": "Main #001",
+    "attackDamage": "Moderately low average",
+    "movementSpeed": "Moderately high average",
+    "attackSpeed": "melee",
+    "healthPoint": "Low"
+  },
+  {
+    "name": "Charger",
+    "type": "TANK",
+    "mapName": "Main #001",
+    "attackDamage": "Average",
+    "movementSpeed": "Moderately high average",
+    "attackSpeed": "melee",
+    "healthPoint": "Moderately high average"
+  },
+  {
+    "name": "Warden",
+    "type": "MAGE",
+    "mapName": "EXP map #003",
+    "attackDamage": "Moderately high average",
+    "movementSpeed": "Moderately low average",
+    "attackSpeed": "Moderately low average",
+    "healthPoint": "Average"
+  },
+  {
+    "name": "Flower boy",
+    "type": "MELEE",
+    "mapName": "EXP map #003",
+    "attackDamage": "Low",
+    "movementSpeed": "Average",
+    "attackSpeed": "melee",
+    "healthPoint": "Low"
+  },
+  {
+    "name": "Moss Monster",
+    "type": "TANK",
+    "mapName": "EXP map #003",
+    "attackDamage": "High",
+    "movementSpeed": "Moderately low average",
+    "attackSpeed": "melee",
+    "healthPoint": "High"
+  },
+  {
+    "name": "Earth dog",
+    "type": "MELEE",
+    "mapName": "EXP map #003",
+    "attackDamage": "Average",
+    "movementSpeed": "Moderately high average",
+    "attackSpeed": "melee",
+    "healthPoint": "Average"
+  },
+  {
+    "name": "Heavy slicer",
+    "type": "TANK",
+    "mapName": "Main #001",
+    "attackDamage": "Moderately high average",
+    "movementSpeed": "Moderately low average",
+    "attackSpeed": "melee",
+    "healthPoint": "Moderately high average"
+  },
+  {
+    "name": "Sword droid",
+    "type": "MELEE",
+    "mapName": "Main #001",
+    "attackDamage": "Moderately high average",
+    "movementSpeed": "Average",
+    "attackSpeed": "melee",
+    "healthPoint": "Average"
+  },
+  {
+    "name": "Laser droid",
+    "type": "MELEE",
+    "mapName": "Main #001",
+    "attackDamage": "Moderately high average",
+    "movementSpeed": "Low",
+    "attackSpeed": "melee",
+    "healthPoint": "Moderately low average"
+  },
+  {
+    "name": "Shield droid",
+    "type": "TANK",
+    "mapName": "Main #001",
+    "attackDamage": "Low",
+    "movementSpeed": "Low",
+    "attackSpeed": "melee",
+    "healthPoint": "High"
+  },
+  {
+    "name": "Hopper",
+    "type": "RANGED",
+    "mapName": "Main #001",
+    "attackDamage": "High",
+    "movementSpeed": "High",
+    "attackSpeed": "melee",
+    "healthPoint": "Moderately low average"
+  },
+  {
+    "name": "Flame boy",
+    "type": "RANGED",
+    "mapName": "Main #001",
+    "attackDamage": "Moderately low average",
+    "movementSpeed": "Moderately low average",
+    "attackSpeed": "Average",
+    "healthPoint": "Low"
+  },
+  {
+    "name": "Viking warrior",
+    "type": "MELEE",
+    "mapName": "Main #001",
+    "attackDamage": "Average",
+    "movementSpeed": "Moderately high average",
+    "attackSpeed": "melee",
+    "healthPoint": "Moderately high average"
+  },
+  {
+    "name": "Spear warrior",
+    "type": "MELEE",
+    "mapName": "Main #001",
+    "attackDamage": "Average",
+    "movementSpeed": "Average",
+    "attackSpeed": "melee",
+    "healthPoint": "Average"
+  },
+  {
+    "name": "Samurai droid",
+    "type": "MELEE",
+    "mapName": "Main #001",
+    "attackDamage": "Moderately high average",
+    "movementSpeed": "Average",
+    "attackSpeed": "melee",
+    "healthPoint": "Average"
+  },
+  {
+    "name": "Spear samurai",
+    "type": "MELEE",
+    "mapName": "Main #001",
+    "attackDamage": "Moderately high average",
+    "movementSpeed": "Moderately high average",
+    "attackSpeed": "melee",
+    "healthPoint": "Average"
+  },
+  {
+    "name": "Mage samurai",
+    "type": "MAGE",
+    "mapName": "Main #001",
+    "attackDamage": "High",
+    "movementSpeed": "Low",
+    "attackSpeed": "Moderately low average",
+    "healthPoint": "Moderately low average"
+  },
+  {
+    "name": "Ancient bot",
+    "type": "MELEE",
+    "mapName": "Main #001",
+    "attackDamage": "Moderately low average",
+    "movementSpeed": "Moderately high average",
+    "attackSpeed": "melee",
+    "healthPoint": "Moderately low average"
+  },
+  {
+    "name": "Ancient boss",
+    "type": "MELEE",
+    "mapName": "Boss Map #005",
+    "attackDamage": "Moderately low average",
+    "movementSpeed": "Moderately low average",
+    "attackSpeed": "melee",
+    "healthPoint": "High"
+  },
+  {
+    "name": "Robo boy",
+    "type": "MELEE",
+    "mapName": "Main #001",
+    "attackDamage": "Low",
+    "movementSpeed": "Moderately high average",
+    "attackSpeed": "melee",
+    "healthPoint": "Low"
+  },
+  {
+    "name": "Capitan Skeleton ",
+    "type": "MELEE",
+    "mapName": "Boss Map #005",
+    "attackDamage": "Moderately high average",
+    "movementSpeed": "Moderately low average",
+    "attackSpeed": "Average",
+    "healthPoint": "High"
+  },
+  {
+    "name": "Goblins",
+    "type": "MELEE",
+    "mapName": "Gold map #002",
+    "attackDamage": "Moderately low average",
+    "movementSpeed": "High",
+    "attackSpeed": "melee",
+    "healthPoint": "Moderately low average"
+  },
+  {
+    "name": "Miss pirate",
+    "type": "RANGED",
+    "mapName": "Gold map #002",
+    "attackDamage": "Average",
+    "movementSpeed": "Average",
+    "attackSpeed": "Average",
+    "healthPoint": "Low"
+  }
+]
